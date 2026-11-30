@@ -1,0 +1,17 @@
+{
+  "slug": "condition-sells-homes",
+  "topic": "Condition still sells homes",
+  "source": "ClientCare Social row 6: A quiet Tuesday reminder: condition still sells homes in Denver.",
+  "seed": 11,
+  "hook": "Does condition still sell homes?",
+  "hookSub": "A quiet reminder for Denver metro sellers",
+  "slides": [
+    { "big": "Clean and well lit gets attention", "small": "The homes that move are clean, well lit and priced for today's market, not last year's." },
+    { "big": "Small things make a real difference", "small": "Fresh paint, decluttering and good photos change how fast a home gets attention." },
+    { "big": "No full renovation needed", "small": "Just a home that shows well for what it is." },
+    { "big": "Get a second opinion before you list", "small": "A walk-through with fresh eyes shows what will matter most for your home." }
+  ],
+  "comment": "Would you paint before selling? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Tamila Aspen, Real Estate Agent & Mortgage Loan Officer"
+}
