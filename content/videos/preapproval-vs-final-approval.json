@@ -1,0 +1,17 @@
+{
+  "slug": "preapproval-vs-final-approval",
+  "topic": "Preapproval vs final loan approval",
+  "source": "ClientCare Social row 21: Pre-approval and final loan approval are not the same thing.",
+  "seed": 41,
+  "hook": "Myth: preapproval means you're approved",
+  "hookSub": "This mix-up trips up a lot of buyers",
+  "slides": [
+    { "big": "Preapproval is an early look", "small": "A lender reviews your income, assets and credit and gives you a good working budget." },
+    { "big": "Final approval comes later", "small": "Underwriting reviews and verifies your full file. A preapproval is not a guaranteed loan offer." },
+    { "big": "The home gets checked too", "small": "The appraisal estimates the home's value, and the property itself must be cleared to close." },
+    { "big": "Stay steady until closing", "small": "New debt or big purchases on credit can change your numbers. Ask your lender first." }
+  ],
+  "comment": "Did you believe this myth? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
