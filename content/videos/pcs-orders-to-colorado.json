@@ -1,0 +1,17 @@
+{
+  "slug": "pcs-orders-to-colorado",
+  "topic": "PCS orders to Colorado: what to do first",
+  "source": "src/pages/va-loans-pcs.astro (Your PCS Move, Step by Step)",
+  "seed": 6,
+  "hook": "PCS orders to Colorado. What first?",
+  "hookSub": "4 steps when the clock is already running",
+  "slides": [
+    { "big": "Get your Certificate of Eligibility", "small": "Then get preapproved, so you know your VA loan budget before you look at a single house." },
+    { "big": "Pick the area by your commute", "small": "Start from where you report: Buckley, Fort Carson, Peterson, Schriever or the Air Force Academy." },
+    { "big": "Can't fly in? Tour by video", "small": "A live video walk-through shows what photos hide. Most closing documents can be signed electronically." },
+    { "big": "Set deadlines around your report date", "small": "Leave room for the VA appraisal. Eligible buyers can buy with 0% down." }
+  ],
+  "comment": "How many PCS moves have you made? Tell us a number.",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
