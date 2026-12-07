@@ -1,122 +1,123 @@
-# Search Console — week 2026-11-22 to 2026-11-28
+# Search Console — week 2026-11-28 to 2026-12-04
 
 | | This week | Last week |
 |---|---|---|
-| Clicks | 6 | 3 |
-| Impressions | 868 | 557 |
-| Avg position | 26.4 | 23.3 |
-| Queries | 122 | 101 |
-| Avg position, without Aspen-town queries | 38.6 | 37.8 |
-| Impressions, without Aspen-town queries | 409 | 248 |
+| Clicks | 4 | 4 |
+| Impressions | 835 | 845 |
+| Avg position | 24.9 | 26.5 |
+| Queries | 137 | 119 |
+| Avg position, without Aspen-town queries | 28.4 | 39.4 |
+| Impressions, without Aspen-town queries | 375 | 417 |
 
 _Avg position and impressions in the top rows include everything Google showed, also searches about Aspen, CO (the ski town). The "without Aspen-town" rows count only real queries, and all lists below exclude the Aspen-town ones._
 
 ## Moved up
-- **selling a house during divorce colorado** — pos 35.9, 12 impr, 0 clicks (was pos 65)
-- **colorado divorce sell house** — pos 57, 8 impr, 0 clicks (was pos 72.5)
-- **cash out refinance greenwood village co** — pos 75.2, 4 impr, 0 clicks (was pos 84)
-- **cost of selling a home in highlands ranch** — pos 12.9, 15 impr, 0 clicks (was pos 20.2)
-- **denver mortgage calculator** — pos 28.7, 3 impr, 0 clicks (was pos 35)
-- **how much is colorado state tax** — pos 29, 1 impr, 0 clicks (was pos 35)
-- **conventional loans greenwood village co** — pos 70.8, 5 impr, 0 clicks (was pos 76.5)
-- **taxes on selling a house in colorado** — pos 43.4, 7 impr, 0 clicks (was pos 49)
-- **fha loans greenwood village co** — pos 55.8, 4 impr, 0 clicks (was pos 61.3)
-- **realtor in south metro denver** — pos 80, 1 impr, 0 clicks (was pos 85)
+- **va loan realtor colorado springs** — pos 18.5, 2 impr, 0 clicks (was pos 54)
+- **selling agent in brighton** — pos 26.2, 4 impr, 0 clicks (was pos 60)
+- **highlands ranch home value estimator** — pos 30, 1 impr, 0 clicks (was pos 52)
+- **aurora co real estate agents** — pos 28, 2 impr, 0 clicks (was pos 48.7)
+- **aurora real estate agents** — pos 25, 1 impr, 0 clicks (was pos 40)
+- **mortgage debt consolidation greenwood village co** — pos 65, 2 impr, 0 clicks (was pos 74.4)
+- **how much does it cost to sell a house in denver** — pos 21.7, 3 impr, 0 clicks (was pos 28.9)
+- **aurora real estate agent** — pos 29, 1 impr, 0 clicks (was pos 36)
+- **how much is a home appraisal in colorado** — pos 50.6, 5 impr, 0 clicks (was pos 56.5)
+- **realtor in south metro denver** — pos 75, 1 impr, 0 clicks (was pos 80)
 
 ## Moved down
-- **aurora co real estate agents** — pos 43.2, 4 impr, 0 clicks (was pos 18)
-- **how much does it cost to sell a house in denver** — pos 37, 6 impr, 0 clicks (was pos 14)
-- **va loans in highlands ranch** — pos 38, 1 impr, 0 clicks (was pos 28.6)
-- **veteran loans greenwood village co** — pos 26.3, 9 impr, 0 clicks (was pos 17.5)
-- **colorado mortgage calculator denver** — pos 29, 1 impr, 0 clicks (was pos 22)
-- **mortgage debt consolidation greenwood village co** — pos 73.8, 5 impr, 0 clicks (was pos 66.8)
-- **mortgage calculator with taxes and insurance denver** — pos 31, 1 impr, 0 clicks (was pos 25)
-- **divorce real estate agent denver** — pos 41.2, 4 impr, 0 clicks (was pos 36)
-- **average property tax in colorado** — pos 16, 3 impr, 0 clicks (was pos 11)
-- **home loans greenwood village co** — pos 77.2, 4 impr, 0 clicks (was pos 73.7)
+- **bank statement loans colorado** — pos 53.8, 6 impr, 0 clicks (was pos 17)
+- **veteran loans greenwood village co** — pos 41.1, 8 impr, 0 clicks (was pos 16.9)
+- **how much does it cost to sell a house** — pos 13.7, 3 impr, 0 clicks (was pos 1)
+- **how to price a house to sell in denver** — pos 49.4, 8 impr, 0 clicks (was pos 38)
+- **real estate agent aurora co** — pos 61, 2 impr, 0 clicks (was pos 50)
+- **veteran mortgages greenwood village co** — pos 35.2, 9 impr, 0 clicks (was pos 25.3)
+- **1 percent realtor denver** — pos 28.5, 2 impr, 0 clicks (was pos 20.5)
+- **cost of selling a house in colorado** — pos 15.3, 3 impr, 0 clicks (was pos 11)
+- **denver vs lakewood commercial real estate** — pos 17.8, 12 impr, 0 clicks (was pos 14.6)
+- **va lender denver co** — pos 33.5, 2 impr, 0 clicks (was pos 30.5)
 
 ## New queries
-- **how much is my home worth** — pos 41.3, 9 impr, 0 clicks
-- **how to price a house to sell in denver** — pos 40, 7 impr, 0 clicks
-- **mortgage lenders in lone tree co** — pos 66, 5 impr, 0 clicks
-- **mortgages in lone tree co** — pos 70.4, 5 impr, 0 clicks
-- **selling a house in colorado** — pos 30.8, 5 impr, 0 clicks
-- **denver mortgage broker first time buyer** — pos 60.2, 4 impr, 0 clicks
-- **mortgages in highlands ranch co** — pos 72.5, 4 impr, 0 clicks
-- **how much is a home appraisal in colorado** — pos 56.3, 3 impr, 0 clicks
-- **property taxes in colorado** — pos 30, 3 impr, 0 clicks
-- **real estate agent aurora co** — pos 57.3, 3 impr, 0 clicks
-- **selling agent in brighton** — pos 48.3, 3 impr, 0 clicks
-- **1 percent realtor denver** — pos 20.5, 2 impr, 0 clicks
-- **aurora real estate agent** — pos 32.5, 2 impr, 0 clicks
-- **aurora real estate agents** — pos 32.5, 2 impr, 0 clicks
-- **bad credit home loans denver** — pos 40, 2 impr, 0 clicks
+- **va loans in lone tree** — pos 48.4, 11 impr, 0 clicks
+- **colorado bank statement home loans** — pos 28.1, 7 impr, 0 clicks
+- **home loan calculator colorado** — pos 36.9, 7 impr, 0 clicks
+- **bank statement loan colorado** — pos 68.4, 5 impr, 0 clicks
+- **realtor estimate home value** — pos 12.4, 5 impr, 0 clicks
+- **stated income loan colorado** — pos 57.6, 5 impr, 0 clicks
+- **realtor house value** — pos 13.5, 4 impr, 0 clicks
+- **realtor what is my home worth** — pos 11.2, 4 impr, 0 clicks
+- **sell a divorce home denver co** — pos 12, 4 impr, 0 clicks
+- **sell house during divorce lakewood co** — pos 16.5, 4 impr, 0 clicks
+- **average mortgage payment in colorado** — pos 30.3, 3 impr, 0 clicks
+- **house estimate** — pos 10.3, 3 impr, 0 clicks
+- **realtor home estimate** — pos 10.7, 3 impr, 0 clicks
+- **realtor how much is my house worth** — pos 12.7, 3 impr, 0 clicks
+- **sell a divorce home aurora co** — pos 14.3, 3 impr, 0 clicks
 
 ## Dropped out
-- real estate closing costs in colorado (was pos 55.2)
-- home loan calculator colorado (was pos 54.7)
-- how much does it cost to sell a house (was pos 6.7)
-- colorado real estate loans (was pos 54.5)
-- how much does it cost to sell a home (was pos 9.5)
-- military friendly realtor colorado springs (was pos 42)
-- property tax mortgage calculator (was pos 45.5)
-- real estate financing denver (was pos 79)
-- selling va loan home colorado springs (was pos 21)
-- 1099 loan denver colorado (was pos 59)
+- mortgages greenwood village co (was pos 70.7)
+- conventional home mortgage greenwood village co (was pos 59.2)
+- conventional loans greenwood village co (was pos 71.2)
+- first time home buyer lenders denver co (was pos 83.2)
+- best mortgage services breckenridge, co (was pos 80.6)
+- cash out refinance greenwood village co (was pos 77.8)
+- colorado transfer tax calculator (was pos 36)
+- fha loans greenwood village co (was pos 56.6)
+- home loans greenwood village co (was pos 75.8)
+- mortgage broker greenwood village co (was pos 59.8)
 
 ## Key searches
-- **cost of selling a home in highlands ranch** — pos 12.9, 15 impr, 0 clicks (was pos 20.2)
-- **va loans greenwood village co** — pos 23.7, 14 impr, 0 clicks (was pos 22.3)
-- **veteran mortgages greenwood village co** — pos 26.4, 14 impr, 0 clicks (was pos 26.2)
-- **colorado mortgage calculator** — pos 34.8, 12 impr, 0 clicks (was pos 37.9)
-- **selling a house during divorce colorado** — pos 35.9, 12 impr, 0 clicks (was pos 65)
-- **mortgage payment calculator colorado** — pos 25.5, 11 impr, 0 clicks (was pos 27)
-- **denver vs lakewood commercial real estate** — pos 14.4, 9 impr, 0 clicks (was pos 17.7)
-- **mortgage calculator colorado** — pos 37.2, 9 impr, 0 clicks (was pos 39.3)
-- **colorado divorce sell house** — pos 57, 8 impr, 0 clicks (was pos 72.5)
-- **how to price a house to sell in denver** — pos 40, 7 impr, 0 clicks
-- **mortgage calculator colorado denver** — pos 28.7, 7 impr, 0 clicks (was pos 31.4)
-- **mortgage calculator denver colorado** — pos 27.9, 7 impr, 0 clicks (was pos 27.3)
-- **highlands ranch vs parker** — pos 12.7, 6 impr, 0 clicks (was pos 15.3)
-- **how much does it cost to sell a house in denver** — pos 37, 6 impr, 0 clicks (was pos 14)
-- **mortgages greenwood village co** — pos 70.7, 6 impr, 0 clicks (was pos 71)
-- **sell house during divorce denver** — pos 15, 6 impr, 0 clicks (was pos 14)
-- **va loans in castle rock** — pos 19.3, 6 impr, 0 clicks (was pos 19.6)
-- **best mortgage services breckenridge, co** — pos 80.6, 5 impr, 0 clicks (was pos 80)
-- **mortgage debt consolidation greenwood village co** — pos 73.8, 5 impr, 0 clicks (was pos 66.8)
-- **mortgage lenders in lone tree co** — pos 66, 5 impr, 0 clicks
-- **mortgages in lone tree co** — pos 70.4, 5 impr, 0 clicks
-- **what are closing costs when selling a house in aurora** — pos 3, 5 impr, 0 clicks (was pos 1)
-- **aurora co real estate agents** — pos 43.2, 4 impr, 0 clicks (was pos 18)
-- **conventional home mortgage greenwood village co** — pos 58.5, 4 impr, 0 clicks (was pos 61)
-- **denver mortgage broker first time buyer** — pos 60.2, 4 impr, 0 clicks
+- **colorado mortgage calculator** — pos 31.3, 19 impr, 0 clicks (was pos 36.2)
+- **denver vs lakewood commercial real estate** — pos 17.8, 12 impr, 0 clicks (was pos 14.6)
+- **va loans in lone tree** — pos 48.4, 11 impr, 0 clicks
+- **cost of selling a home in highlands ranch** — pos 15.4, 10 impr, 0 clicks (was pos 12.9)
+- **mortgage calculator colorado denver** — pos 29.6, 9 impr, 0 clicks (was pos 28.7)
+- **veteran mortgages greenwood village co** — pos 35.2, 9 impr, 0 clicks (was pos 25.3)
+- **how to price a house to sell in denver** — pos 49.4, 8 impr, 0 clicks (was pos 38)
+- **va loans greenwood village co** — pos 26, 7 impr, 0 clicks (was pos 23.3)
+- **mortgage payment calculator colorado** — pos 26, 6 impr, 0 clicks (was pos 25.7)
+- **colorado divorce sell house** — pos 54.2, 5 impr, 0 clicks (was pos 57)
+- **highlands ranch vs parker** — pos 11.8, 5 impr, 0 clicks (was pos 13.4)
+- **mortgage calculator denver colorado** — pos 25.2, 5 impr, 0 clicks (was pos 28.3)
+- **va loans in castle rock** — pos 18, 5 impr, 0 clicks (was pos 19.3)
+- **divorce real estate agent denver** — pos 42.8, 4 impr, 0 clicks (was pos 41.2)
+- **mortgage calculator colorado** — pos 34.2, 4 impr, 0 clicks (was pos 37.9)
+- **sell a divorce home denver co** — pos 12, 4 impr, 0 clicks
+- **sell house during divorce denver** — pos 12.8, 4 impr, 0 clicks (was pos 14.9)
+- **sell house during divorce lakewood co** — pos 16.5, 4 impr, 0 clicks
+- **selling agent in brighton** — pos 26.2, 4 impr, 0 clicks (was pos 60)
+- **veteran loans colorado springs co** — pos 29.5, 4 impr, 0 clicks (was pos 30.5)
+- **average mortgage payment in colorado** — pos 30.3, 3 impr, 0 clicks
+- **how much does it cost to sell a house in denver** — pos 21.7, 3 impr, 0 clicks (was pos 28.9)
+- **sell a divorce home aurora co** — pos 14.3, 3 impr, 0 clicks
+- **sell a divorce home lakewood co** — pos 12, 3 impr, 0 clicks
+- **sell house behind on mortgage payments denver co** — pos 12.3, 3 impr, 0 clicks
 
 ## Top pages
-- /cost-to-sell-a-house-in-colorado — 0 clicks, 158 impr, pos 13.4
-- /moving-to-colorado — 0 clicks, 137 impr, pos 15.2
-- /mortgage — 0 clicks, 126 impr, pos 63.3
-- /blog/moving-from-texas-to-colorado — 2 clicks, 80 impr, pos 6.0
-- /va-loans-pcs — 0 clicks, 66 impr, pos 29.3
-- /mortgage-calculator — 0 clicks, 63 impr, pos 30.7
-- /selling-house-during-divorce — 0 clicks, 39 impr, pos 34.2
-- / — 1 clicks, 32 impr, pos 30.9
-- /blog/lakewood-vs-arvada — 1 clicks, 31 impr, pos 9
-- /home-value — 1 clicks, 30 impr, pos 49.5
-- /blog/littleton-vs-englewood — 1 clicks, 24 impr, pos 9.9
-- /blog/parker-vs-highlands-ranch — 0 clicks, 23 impr, pos 10.1
-- /areas/aurora — 0 clicks, 18 impr, pos 36.7
-- /self-employed-mortgage-colorado — 0 clicks, 12 impr, pos 34.8
-- /areas/brighton — 0 clicks, 9 impr, pos 29.1
+- /cost-to-sell-a-house-in-colorado — 0 clicks, 142 impr, pos 17.2
+- /mortgage-calculator — 0 clicks, 85 impr, pos 32.9
+- /home-value — 0 clicks, 81 impr, pos 27.6
+- /va-loans-pcs — 0 clicks, 66 impr, pos 40.1
+- /moving-to-colorado — 0 clicks, 65 impr, pos 13.5
+- / — 2 clicks, 56 impr, pos 36.9
+- /blog/centennial-vs-highlands-ranch — 0 clicks, 45 impr, pos 7.2
+- /selling-house-during-divorce — 0 clicks, 43 impr, pos 25.6
+- /self-employed-mortgage-colorado — 0 clicks, 40 impr, pos 41.3
+- /blog/littleton-vs-englewood — 1 clicks, 39 impr, pos 8.1
+- /mortgage — 0 clicks, 34 impr, pos 49.0
+- /blog/lakewood-vs-arvada — 1 clicks, 33 impr, pos 11.6
+- /areas/aurora — 0 clicks, 27 impr, pos 22.7
+- /blog/parker-vs-highlands-ranch — 0 clicks, 18 impr, pos 9
+- /blog/moving-from-texas-to-colorado — 0 clicks, 11 impr, pos 4.6
 
 ## Noise: Aspen, CO (ski town) — ignored
-9 queries, 16 impressions. Not Tamila's market; kept in queries-history.csv for reference only.
+16 queries, 30 impressions. Not Tamila's market; kept in queries-history.csv for reference only.
 
-- aspen real estate agent — pos 44.5, 4 impr
-- east aspen real estate — pos 35.3, 3 impr
-- aspen real estate agents — pos 57, 2 impr
-- sell my home in aspen — pos 22, 2 impr
-- aspen condo sales — pos 8, 1 impr
-- aspen mortgage — pos 35, 1 impr
-- aspen realtor — pos 37, 1 impr
-- aspen realtors — pos 48, 1 impr
-- buying property lawyer aspen — pos 72, 1 impr
+- aspen realtor — pos 48.5, 6 impr
+- aspen real estate agent — pos 48.3, 3 impr
+- aspen listing agent — pos 32.5, 2 impr
+- aspen real estate brokers — pos 66.5, 2 impr
+- aspen realtors — pos 53.5, 2 impr
+- buying property lawyer aspen — pos 73, 2 impr
+- home selling agent aspen — pos 92.5, 2 impr
+- real estate agents aspen co — pos 82.5, 2 impr
+- sell my home in aspen — pos 34.5, 2 impr
+- aspen colorado real estate agents — pos 60, 1 impr
