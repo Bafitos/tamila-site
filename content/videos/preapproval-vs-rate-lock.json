@@ -1,0 +1,17 @@
+{
+  "slug": "preapproval-vs-rate-lock",
+  "topic": "Preapproval vs rate lock",
+  "source": "ClientCare Social row 9: Pre-approval is not the same as a rate promise.",
+  "seed": 53,
+  "hook": "Myth: preapproval locks your rate",
+  "hookSub": "It's not a rate promise. Here's how it works",
+  "slides": [
+    { "big": "Preapproval shows what you can borrow", "small": "It tells you and sellers your working budget. It is not a guaranteed loan offer or a rate promise." },
+    { "big": "Your rate is set later", "small": "A separate rate lock means your rate won't change between the offer and closing, if you close on time." },
+    { "big": "Every lock has an end date", "small": "Locks often run 30, 45 or 60 days. Ask your lender what happens if closing is delayed." },
+    { "big": "Changes can still move your rate", "small": "A new loan type, down payment, appraisal value or credit score can change it." }
+  ],
+  "comment": "Did you believe this myth? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
