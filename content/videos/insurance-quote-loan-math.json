@@ -1,0 +1,17 @@
+{
+  "slug": "insurance-quote-loan-math",
+  "topic": "Insurance quote is part of your loan math",
+  "source": "ClientCare Social row 3: Your insurance quote is part of your loan math.",
+  "seed": 67,
+  "hook": "Myth: insurance is a last-minute detail",
+  "hookSub": "Your insurance quote is part of your loan math",
+  "slides": [
+    { "big": "Insurance is in your monthly payment", "small": "It usually sits right alongside principal, interest and property taxes. HOA dues come on top." },
+    { "big": "It counts toward what you qualify for", "small": "Lenders look at your full housing payment, insurance and HOA dues included, not just the loan." },
+    { "big": "Get a real quote, not a guess", "small": "Ask for a quote on the actual property before your numbers are final, not a generic estimate." },
+    { "big": "Buying a condo? Check the HOA policy", "small": "If the HOA's master policy doesn't cover your unit's interior, you'll need your own policy too." }
+  ],
+  "comment": "Did you believe this myth? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
