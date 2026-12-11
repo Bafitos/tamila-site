@@ -1,0 +1,16 @@
+{
+  "slug": "behind-on-mortgage-before-foreclosure",
+  "topic": "Behind on mortgage payments: options before foreclosure",
+  "hook": "Behind on the mortgage. What now?",
+  "hookSub": "Generally, foreclosure can't start until you're 120 days behind",
+  "slides": [
+    { "big": "Call your loan servicer early", "small": "Ask what options you have. The earlier you call, the more choices stay open." },
+    { "big": "Talk to a free housing counselor", "small": "HUD-approved counseling agencies help for free. Be careful with anyone asking for upfront fees." },
+    { "big": "Ask about a repayment plan", "small": "Or a loan modification. Your servicer may spread out missed payments or change the loan terms." },
+    { "big": "Have equity? Selling can beat waiting", "small": "Selling on your terms usually leaves you better off. Owe more than it's worth? Ask about a short sale." }
+  ],
+  "comment": "Did you know about the 120-day rule? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not legal advice. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507",
+  "seed": 10
+}
