@@ -1,0 +1,17 @@
+{
+  "slug": "fixed-vs-adjustable",
+  "topic": "Fixed vs adjustable-rate mortgage",
+  "source": "ClientCare Social row 25: Fixed or adjustable? It depends on one question.",
+  "seed": 83,
+  "hook": "Fixed or adjustable? It depends on one question",
+  "hookSub": "How long do you plan to stay in the home?",
+  "slides": [
+    { "big": "Fixed: your rate never changes", "small": "The rate is set when you take out the loan and stays the same for the life of the loan." },
+    { "big": "Adjustable: often starts lower, then changes", "small": "Many ARMs start below a fixed rate. After the initial period, the rate adjusts and the payment often goes up." },
+    { "big": "The one question: how long you'll stay", "small": "A shorter timeline changes the math compared to a forever home. There's no one-size-fits-all answer." },
+    { "big": "Could you afford the higher payment?", "small": "Compare rate caps, and don't count on selling or refinancing before the rate changes." }
+  ],
+  "comment": "Which would you pick? Fixed or adjustable?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
