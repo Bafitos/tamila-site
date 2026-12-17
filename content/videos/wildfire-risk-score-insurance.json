@@ -1,0 +1,17 @@
+{
+  "slug": "wildfire-risk-score-insurance",
+  "topic": "Wildfire risk score and your insurance bill",
+  "source": "ClientCare Social row 37: Your wildfire risk score could affect your insurance bill.",
+  "seed": 102,
+  "hook": "Can a wildfire score change your insurance bill?",
+  "hookSub": "It could. Here's what Colorado homeowners can ask",
+  "slides": [
+    { "big": "You can see your score", "small": "Colorado insurers that use wildfire risk scores must tell you yours, and explain it in plain language." },
+    { "big": "Learn what could lower it", "small": "The notice must say which features affected your score, and how mitigation work affects it." },
+    { "big": "Think it's wrong? You can appeal", "small": "You appeal directly to the insurer. The notice must explain that right." },
+    { "big": "Buying? Ask before closing, not after", "small": "Insurance is part of your monthly payment, so get a real quote early in the process." }
+  ],
+  "comment": "Do you know your wildfire score? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Source: Colorado Division of Insurance, HB25-1182. Tamila Aspen · NMLS #2490507"
+}
