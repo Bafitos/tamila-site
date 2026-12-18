@@ -1,0 +1,16 @@
+{
+  "slug": "hoa-vs-metro-district",
+  "topic": "HOA vs metro district: what am I paying?",
+  "hook": "HOA and a metro district? What am I paying?",
+  "hookSub": "Two different bills in many newer Colorado neighborhoods",
+  "seed": 12,
+  "slides": [
+    { "big": "The HOA: dues you pay directly", "small": "The homeowners association runs the neighborhood rules and shared areas. Read its documents before your contract deadline." },
+    { "big": "The metro district: inside your tax bill", "small": "A local taxing district that paid for streets, water lines and parks. Its bonds are repaid through property tax, often 20 to 30 years." },
+    { "big": "Many neighborhoods have both", "small": "Much of the new construction on the Front Range sits in a metro district, and many of those areas also have an HOA." },
+    { "big": "Compare the full monthly payment", "small": "Ask for the full property tax bill for the exact home, not just the county's estimate, plus the HOA dues." }
+  ],
+  "comment": "Does your neighborhood have an HOA, a metro district, or both? Answer 1, 2 or 3.",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Tamila Aspen, Real Estate Agent · denver-real-estates.com"
+}
