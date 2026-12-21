@@ -1,0 +1,17 @@
+{
+  "slug": "winter-roof-gutter-check",
+  "topic": "Winter roof and gutter check",
+  "source": "ClientCare Social row 12: Fall is the season Colorado roofs quietly ask for attention.",
+  "seed": 131,
+  "hook": "Is your roof ready for snow and ice?",
+  "hookSub": "Colorado roofs quietly ask for attention",
+  "slides": [
+    { "big": "Look up from the ground", "small": "Walk around the house and look at your roofline for anything the summer hail season left behind." },
+    { "big": "Clear the gutters", "small": "Leaves and debris block melting snow. Clear gutters and downspouts let it drain away." },
+    { "big": "Check the attic insulation", "small": "Heat escaping into the attic melts roof snow. It refreezes as an ice dam and can push water inside." },
+    { "big": "Get outdoor faucets ready", "small": "Disconnect the garden hoses, drain them and cover the faucets before the next hard freeze." }
+  ],
+  "comment": "Have you checked your roof this year? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Tamila Aspen, Real Estate Agent & Mortgage Loan Officer"
+}
