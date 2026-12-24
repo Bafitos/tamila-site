@@ -1,0 +1,17 @@
+{
+  "slug": "chfa-down-payment-help",
+  "topic": "CHFA down payment assistance",
+  "source": "ClientCare Social row 7: Down payment assistance in Colorado is more than one program.",
+  "seed": 167,
+  "hook": "Myth: Colorado has no down payment help",
+  "hookSub": "Down payment assistance is more than one program",
+  "slides": [
+    { "big": "CHFA can help with upfront cash", "small": "Grants and second mortgage loans can help with a down payment, closing costs, or both." },
+    { "big": "It's more than one program", "small": "Some CHFA programs are for first-time buyers. Others don't require first-time buyer status." },
+    { "big": "Paired with the right first mortgage", "small": "It's used with a CHFA home loan from a participating lender. CHFA doesn't lend to you directly." },
+    { "big": "Homebuyer education comes first", "small": "You finish a CHFA homebuyer education class before closing. Income limits and other rules apply." }
+  ],
+  "comment": "Did you know about CHFA? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Eligibility rules apply. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
