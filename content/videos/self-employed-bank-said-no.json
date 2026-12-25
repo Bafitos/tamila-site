@@ -1,0 +1,17 @@
+{
+  "slug": "self-employed-bank-said-no",
+  "topic": "Self-employed and the bank said no",
+  "source": "Facts from src/pages/self-employed-mortgage-colorado.astro",
+  "seed": 15,
+  "hook": "Self-employed, and the bank said no?",
+  "hookSub": "Your tax return is not the whole story",
+  "slides": [
+    { "big": "Write-offs shrink your income on paper", "small": "They save you taxes, but a regular loan only sees the lower income on your tax return." },
+    { "big": "Bank statement loans", "small": "Income is figured from 12 or 24 months of personal or business deposits instead of tax returns." },
+    { "big": "1099 or P&L loans", "small": "Income can come from your 1099 forms or a profit and loss statement for your business." },
+    { "big": "Compare before you choose", "small": "These loans often cost more. If a regular loan fits your numbers, it is usually cheaper." }
+  ],
+  "comment": "Are you self-employed? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
