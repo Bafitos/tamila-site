@@ -34,7 +34,7 @@ export const site = {
     Instagram: 'https://www.instagram.com/tamila_aspenprohomes/',
     Facebook: 'https://www.facebook.com/tamilahomehunt/',
     LinkedIn: 'https://www.linkedin.com/in/aspenprohomes/',
-    YouTube: 'https://www.youtube.com/channel/UCeCtIGRtvmo-2GYI7T9QkRQ',
+    YouTube: 'https://www.youtube.com/@TamilaAspen',
     Pinterest: 'https://www.pinterest.com/aspenprohomes/',
     X: 'https://x.com/aspen_pro',
   },
