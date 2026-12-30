@@ -36,9 +36,9 @@ export const cities = [
   },
   {
     slug: 'centennial',
-    desc: 'Centennial, CO real estate agent and loan officer Tamila Aspen, office on Belleview Ave. School districts, local tips and client reviews.',
+    desc: 'Low commission real estate agent in Centennial, CO: sell for 1% when you buy your next home with Tamila Aspen, agent and loan officer. Office on Belleview Ave.',
     name: 'Centennial',
-    title: 'Centennial, CO Real Estate Agent & Lender',
+    title: 'Low Commission Real Estate Agent in Centennial, CO',
     lead: 'Tamila’s office is in Centennial, on Belleview Avenue near the Tech Center. Clients here bought, sold, and some did both with her.',
     intro: 'Centennial became a city in 2001, which makes it one of the youngest cities in the metro. It is mostly established neighborhoods with quick access to I-25, the Denver Tech Center and E-470. Interstate 25 divides the city roughly in half.',
     facts: [
@@ -57,6 +57,7 @@ export const cities = [
       { who: 'rumakinyvgeniy', role: 'Bought a home', src: 'Zillow', text: 'A true professional and skilled negotiator. Very punctual and responsive, she handles all tasks efficiently and is available around the clock, 24/7. With extensive experience, she skillfully negotiated the transaction and secured a great discount on the property.' },
     ],
     faq: [
+      ['Is there a low commission real estate agent in Centennial?', 'Yes. Tamila’s office is in Centennial, and when you sell your home and buy your next one with her, her listing fee is 1% instead of the usual up to 3%. Selling only: standard rate. The buyer’s agent for your home is paid separately and is negotiable. The service is full: professional photos she pays for, MLS, marketing and support to closing.'],
       ['Can I meet Tamila in person?', 'Yes. Her office is at 7887 E Belleview Ave, Suite 175, Centennial, CO 80111. Call or text first so she can set a time.'],
       ['Which school district is my Centennial home in?', 'Most of Centennial is in Cherry Creek Schools and the western part is in Littleton Public Schools. Tamila confirms the district for each address.'],
     ],
