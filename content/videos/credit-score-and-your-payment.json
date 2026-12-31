@@ -1,0 +1,17 @@
+{
+  "slug": "credit-score-and-your-payment",
+  "topic": "Credit score and your monthly payment",
+  "source": "ClientCare Social row 51: Your credit score matters more than ever at today's rates.",
+  "seed": 173,
+  "hook": "Your credit score shapes your monthly payment",
+  "hookSub": "Small habits can make a noticeable difference in your quote",
+  "slides": [
+    { "big": "Higher scores can mean lower rates", "small": "A lower rate on the same loan amount means a lower monthly payment." },
+    { "big": "Keep your card balances low", "small": "Scoring models look at how much of your credit limit you use. Paying balances down can help." },
+    { "big": "Skip new credit before you apply", "small": "No new car loan, big card purchases or new cards while you get ready for a mortgage." },
+    { "big": "Start months before you shop", "small": "Check your credit reports for errors early, so there is time to fix them and build a plan." }
+  ],
+  "comment": "Have you checked your credit report this year? Yes or no?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Not a commitment to lend. Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507"
+}
