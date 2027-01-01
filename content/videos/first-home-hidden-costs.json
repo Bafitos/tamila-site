@@ -1,0 +1,16 @@
+{
+  "slug": "first-home-hidden-costs",
+  "topic": "First home: the costs nobody mentions",
+  "hook": "Buying your first home? The costs nobody mentions",
+  "hookSub": "4 things to budget for besides the down payment",
+  "slides": [
+    { "big": "Closing costs", "small": "Your Loan Estimate lists them. A lender must send it within 3 business days of your application." },
+    { "big": "Inspection, plus a sewer scope", "small": "On an older home, a camera in the sewer line can save you from a costly surprise." },
+    { "big": "Taxes, insurance and HOA", "small": "They are part of your monthly payment. Compare homes by the full payment, not the price." },
+    { "big": "A radon test", "small": "Colorado's health department says every home should be tested. It can be part of your inspection." }
+  ],
+  "comment": "Which one surprised you most: 1, 2, 3 or 4?",
+  "follow": "Follow for real-life real estate answers every week.",
+  "footnote": "Tamila Aspen, Real Estate Agent & Mortgage Loan Officer · NMLS #2490507",
+  "seed": 18
+}
